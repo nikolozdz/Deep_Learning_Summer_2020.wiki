@@ -18,6 +18,7 @@
 ### Stats
 ![](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/Documentation/task%201%20acc.png?raw=true)
 
+[Code Lines 45-61](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/1%262.py)
 
 ***
 
@@ -25,6 +26,7 @@
 
 ![](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/Documentation/task%201%20prediction.png?raw=true)
 
+[Code Lines 64-72](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/1%262.py)
 
 ***
 
@@ -33,6 +35,8 @@
 ### In this task I added 2 more layers one sigmoid and one tanh and it slightly improved accuracy.
 ![](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/Documentation/Task%203%20acc.png?raw=true)
 
+[Code - Added layers Lines 35-36](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/3.py)
+
 
 ***
 
@@ -40,7 +44,7 @@
 
 ![](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/Documentation/task%204.png?raw=true)
 
-
+[Code - Scaling part is removed ](https://github.com/nikolozdz/Deep_Learning_Summer_2020/blob/master/DL_ICP2/4.py)
 
 ***
 
