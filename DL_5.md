@@ -1,6 +1,6 @@
 # Deep Learning 5 - LSMT
 
-## In this ICP we had 3 Tasks - Using LSMT and GridSearch
+## In this ICP we had 3 Tasks - Using LSTM and GridSearch
 
 
 ***
