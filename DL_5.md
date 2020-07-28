@@ -1,4 +1,4 @@
-# Deep Learning 5 - LSMT
+# Deep Learning 5 - LSTM
 
 ## In this ICP we had 3 Tasks - Using LSTM and GridSearch
 
@@ -6,7 +6,7 @@
 ***
 
 
-## Task 1 - LSMT 
+## Task 1 - LSTM
 ### In this task we have to figure out if a given tweet has positive or negative sentiments by using LSMT.
 ### Tweet -  **“A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”**
 ### Code Below.
