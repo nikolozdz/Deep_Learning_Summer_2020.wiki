@@ -37,4 +37,4 @@
 
 # Summary 
 
-## In this task I learned about LSMT and GridSearch.
+## In this task I learned about LSTM and GridSearch.
